@@ -73,6 +73,8 @@ extraConfigMaps:
       {"name":"web","hostport":"eosmedia.cern.ch","remotemountdir":"/eos/web/","auth":{"ssskeytab":"/etc/eos.keytab"}}
     fuse.workspace.conf: |
       {"name":"workspace","hostport":"eospublic.cern.ch","remotemountdir":"/eos/workspace/","auth":{"ssskeytab":"/etc/eos.keytab"}}
+    fuse.opendata.conf: |
+      {"name":"opendata","hostport":"eospublic.cern.ch","remotemountdir":"/eos/opendata/","auth":{"ssskeytab":"/etc/eos.keytab"}}
     auto.eos: |
       ams -fstype=eosx,fsname=ams  :eosxd
       atlas -fstype=eosx,fsname=atlas  :eosxd
@@ -83,6 +85,7 @@ extraConfigMaps:
       theory -fstype=eosx,fsname=theory  :eosxd
       web -fstype=eosx,fsname=web  :eosxd
       workspace -fstype=eosx,fsname=workspace  :eosxd
+      opendata -fstype=eosx,fsname=opendata  :eosxd
 
       # EOS instance-letter mappings are defined in their respective
       # client configs in /etc/eos.
